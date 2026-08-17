@@ -1,0 +1,7 @@
+{
+  "name": "pure-ocean-breeze",
+  "version": "6.5.0",
+  "description": "一个量化多因子研究的框架，包含数据、回测、因子加工等方面的功能",
+  "author": "chenzongwei <winterwinter999@163.com>",
+  "homepage": "https://github.com/chen-001/pure_ocean_breeze"
+}
